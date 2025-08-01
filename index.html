@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional travel agency offering customized travel packages, tours, and vacation planning services worldwide.">
+    <meta name="keywords" content="travel, tourism, vacation, packages, tours, travel agency">
+    <title>Wanderlust Travel Agency - Your Dream Vacation Awaits</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/hero.css">
+    <link rel="stylesheet" href="styles/about.css">
+    <link rel="stylesheet" href="styles/services.css">
+    <link rel="stylesheet" href="styles/packages.css">
+    <link rel="stylesheet" href="styles/testimonials.css">
+    <link rel="stylesheet" href="styles/contact.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/modal.css">
+    <link rel="stylesheet" href="styles/gallery.css">
+    <link rel="stylesheet" href="styles/wedding.css">
+    <link rel="stylesheet" href="styles/magical.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <img src="./public/logo.webp" alt="Wanderlust Travel Logo" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-home"></i></span>
+                        <span class="nav-text">Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-info-circle"></i></span>
+                        <span class="nav-text">About</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-concierge-bell"></i></span>
+                        <span class="nav-text">Gallery</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#packages" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-suitcase"></i></span>
+                        <span class="nav-text">Packages</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-star"></i></span>
+                        <span class="nav-text">Reviews</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-envelope"></i></span>
+                        <span class="nav-text">Contact</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <div class="nav-cta">
+                    <a href="#" onclick="" class="btn enquire-btn">
+                        <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+                        <span class="btn-text">Book Now</span>
+                    </a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="scroll-progress"></div>
+</header>
+
+
+
+
+    <!-- Hero Section -->
+    <section class="hero-slider" id="home">
+    <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/1659438/pexels-photo-1659438.jpeg?auto=compress&cs=tinysrgb&w=1920');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your Next Adventure</h1>
+            <p class="hero-subtitle">Create unforgettable memories with expertly crafted travel experiences.</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn btn-primary">Explore Packages</a>
+                <a href="#" class="btn btn-secondary heroInquiry">Start Planning</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide active" style="background-image: url('https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=1920');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Wander the World in Style</h1>
+            <p class="hero-subtitle">Luxury tours designed to inspire and satisfy your wanderlust.</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn btn-primary">See Destinations</a>
+                <a href="#" class="btn btn-secondary heroInquiry">Start Planning</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/457882/pexels-photo-457882.jpeg?auto=compress&cs=tinysrgb&w=1920');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Experience Iconic Locations</h1>
+            <p class="hero-subtitle">From cities to mountains, we bring the world to your doorstep.</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn btn-primary">Popular Tours</a>
+                <a href="#" class="btn btn-secondary heroInquiry">Enquire Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="slider-arrow left">&#10094;</button>
+    <button class="slider-arrow right">&#10095;</button>
+
+    <!-- Dots -->
+    <div class="slider-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+</section>
+
+
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Wanderlust Travel</h2>
+                <p class="section-subtitle">Your trusted partner in creating extraordinary travel experiences</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Why Choose Us?</h3>
+                    <p>With over 15 years of experience in the travel industry, we specialize in creating personalized travel experiences that exceed expectations. Our team of travel experts is dedicated to making your dream vacation a reality.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-globe-americas"></i>
+                            <div>
+                                <h4>Global Destinations</h4>
+                                <p>Access to over 150+ destinations worldwide</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Expert Team</h4>
+                                <p>Professional travel consultants at your service</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Award Winning</h4>
+                                <p>Recognized for excellence in travel services</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/1271619/pexels-photo-1271619.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Travel team planning">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Gallery Section -->
+<section class="custom-gallery" id="gallery">
+    <div class="container">
+        <div class="gallery-header">
+            <h2>Travel Gallery</h2>
+            <p>Discover breathtaking destinations captured by our travelers.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="./public/1.jpg" alt="Mountain Lake">
+            <img src="./public/2.jpg" alt="Beautiful Beach">
+            <img src="./public/3.jpg" alt="Historic Architecture">
+            <img src="./public/4.jpg" alt="Scenic Landscape">
+            <img src="./public/5.jpg" alt="Santorini Greece">
+            <img src="./public/6.jpg" alt="Tropical Island">
+            <img src="./public/7.jpg" alt="Sunset Sky">
+            <img src="./public/8.jpg" alt="City Skyline at Night">
+            <img src="./public/9.jpg" alt="City Skyline at Night">
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-image" src="" alt="Large Preview">
+    </div>
+</section>
+
+
+
+
+    <!-- Services Section -->
+    <!-- <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive travel solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Flight Booking</h3>
+                    <p>Best deals on domestic and international flights with flexible booking options</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Hotel Reservations</h3>
+                    <p>Luxury to budget accommodations in prime locations worldwide</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Transportation</h3>
+                    <p>Car rentals, airport transfers, and local transportation services</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Tour Packages</h3>
+                    <p>Curated travel packages with guided tours and local experiences</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Visa Assistance</h3>
+                    <p>Complete visa processing and documentation support</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support for all your travel needs</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Travel Packages Section -->
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Travel Packages</h2>
+                <p class="section-subtitle">Discover our most loved destinations and experiences</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.pexels.com/photos/1450340/pexels-photo-1450340.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bali Paradise">
+                        <div class="package-badge">Best Seller</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Bali Paradise</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Bali, Indonesia</p>
+                        <p class="package-description">Experience the magic of Bali with pristine beaches, ancient temples, and vibrant culture.</p>
+                        <div class="package-features">
+                            <span><i class="fas fa-calendar"></i> 7 Days / 6 Nights</span>
+                            <span><i class="fas fa-users"></i> 2-4 People</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="price">₹21,299</span>
+                            <span class="per-person">per person</span>
+                        </div>
+                        <button class="btn btn-primary enquire-btn" data-package="Bali Paradise">Enquire Now</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.pexels.com/photos/1450359/pexels-photo-1450359.jpeg?auto=compress&cs=tinysrgb&w=800" alt="European Grand Tour">
+                    </div>
+                    <div class="package-content">
+                        <h3>European Grand Tour</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Paris, Rome, Amsterdam</p>
+                        <p class="package-description">Explore the best of Europe with iconic cities, rich history, and stunning architecture.</p>
+                        <div class="package-features">
+                            <span><i class="fas fa-calendar"></i> 12 Days / 11 Nights</span>
+                            <span><i class="fas fa-users"></i> 2-6 People</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="price">₹12,499</span>
+                            <span class="per-person">per person</span>
+                        </div>
+                        <button class="btn btn-primary enquire-btn" data-package="European Grand Tour">Enquire Now</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.pexels.com/photos/1591447/pexels-photo-1591447.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dubai Luxury">
+                        <div class="package-badge">Luxury</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Dubai Luxury Experience</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Dubai, UAE</p>
+                        <p class="package-description">Indulge in luxury with world-class shopping, dining, and iconic landmarks, mounatins.</p>
+                        <div class="package-features">
+                            <span><i class="fas fa-calendar"></i> 5 Days / 4 Nights</span>
+                            <span><i class="fas fa-users"></i> 2-4 People</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="price">₹15,899</span>
+                            <span class="per-person">per person</span>
+                        </div>
+                        <button class="btn btn-primary enquire-btn" data-package="Dubai Luxury Experience">Enquire Now</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.pexels.com/photos/2356045/pexels-photo-2356045.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Thailand Adventure">
+                    </div>
+                    <div class="package-content">
+                        <h3>Thailand Adventure</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Bangkok, Phuket, Chiang Mai</p>
+                        <p class="package-description">Discover Thailand's diverse landscapes, from bustling cities to serene beaches.</p>
+                        <div class="package-features">
+                            <span><i class="fas fa-calendar"></i> 10 Days / 9 Nights</span>
+                            <span><i class="fas fa-users"></i> 2-8 People</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="price">₹11,599</span>
+                            <span class="per-person">per person</span>
+                        </div>
+                        <button class="btn btn-primary enquire-btn" data-package="Thailand Adventure">Enquire Now</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.pexels.com/photos/1659437/pexels-photo-1659437.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Japanese Culture">
+                    </div>
+                    <div class="package-content">
+                        <h3>Japanese Culture Tour</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Tokyo, Kyoto, Osaka</p>
+                        <p class="package-description">Immerse yourself in Japanese culture, tradition, and modern innovation.</p>
+                        <div class="package-features">
+                            <span><i class="fas fa-calendar"></i> 8 Days / 7 Nights</span>
+                            <span><i class="fas fa-users"></i> 2-6 People</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="price">₹12,199</span>
+                            <span class="per-person">per person</span>
+                        </div>
+                        <button class="btn btn-primary enquire-btn" data-package="Japanese Culture Tour">Enquire Now</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.pexels.com/photos/1591373/pexels-photo-1591373.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Maldives Honeymoon">
+                        <div class="package-badge">Romantic</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Maldives Honeymoon</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Maldives</p>
+                        <p class="package-description">Perfect romantic getaway with overwater villas and crystal-clear waters.</p>
+                        <div class="package-features">
+                            <span><i class="fas fa-calendar"></i> 6 Days / 5 Nights</span>
+                            <span><i class="fas fa-users"></i> 2 People</span>
+                        </div>
+                        <div class="package-price">
+                            <span class="price">₹13,299</span>
+                            <span class="per-person">per person</span>
+                        </div>
+                        <button class="btn btn-primary enquire-btn" data-package="Maldives Honeymoon">Enquire Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+ <section class="magical-section">
+    <div class="magical-text">
+      <img src="./public/logo.webp" alt="Wedding Logo" class="logo" />
+      <h1><span class="highlight">A Magical</span><br />Venue for Your Special Day</h1>
+      <p>
+        Experience the perfect blend of nature’s beauty and luxury with Alveera Hospitality.
+        We offer a stunning venue in the heart of Jim Corbett, where your wedding day becomes
+        a timeless celebration surrounded by scenic landscapes and impeccable service. Let us
+        craft an enchanting experience that you and your guests will cherish forever.
+      </p>
+      <div style="width: 30%; margin: auto;">
+      <button class="btn btn-secondary enquire-btn">Get In Touch</button>
+      </div>
+    </div>
+    <div class="magical-image">
+      <img src="./public/travel-world.jpg" alt="Wedding Couple" />
+    </div>
+  </section>
+
+
+
+
+
+
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">What Our Travelers Say</h2>
+      <p class="section-subtitle">Real experiences from our satisfied customers</p>
+    </div>
+
+    <div class="testimonials-slider-wrapper">
+      <div class="testimonials-slider">
+        <!-- Individual Testimonial Cards -->
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"Absolutely amazing experience! The team at Wanderlust Travel made our honeymoon in Bali unforgettable. Every detail was perfectly planned."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Sarah Johnson" />
+            <div class="author-info">
+              <h4>Sarah Johnson</h4>
+              <span>Newlywed Couple</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Duplicate or add more cards as needed -->
+        <div class="testimonial-card"> <!-- Michael -->
+          <div class="testimonial-content">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Professional service and excellent value for money. Our European tour was well-organized and we got to see everything we wanted."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Michael Chen" />
+            <div class="author-info">
+              <h4>Michael Chen</h4>
+              <span>Business Executive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card"> <!-- Michael -->
+          <div class="testimonial-content">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Professional service and excellent value for money. Our European tour was well-organized and we got to see everything we wanted."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Michael Chen" />
+            <div class="author-info">
+              <h4>Michael Chen</h4>
+              <span>Business Executive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card"> <!-- Michael -->
+          <div class="testimonial-content">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Professional service and excellent value for money. Our European tour was well-organized and we got to see everything we wanted."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Michael Chen" />
+            <div class="author-info">
+              <h4>Michael Chen</h4>
+              <span>Business Executive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card"> <!-- Michael -->
+          <div class="testimonial-content">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Professional service and excellent value for money. Our European tour was well-organized and we got to see everything we wanted."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Michael Chen" />
+            <div class="author-info">
+              <h4>Michael Chen</h4>
+              <span>Business Executive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card"> <!-- Emily -->
+          <div class="testimonial-content">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Family trip to Thailand was perfectly planned. The kids had a blast and we discovered amazing places we never would have found on our own."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Emily Rodriguez" />
+            <div class="author-info">
+              <h4>Emily Rodriguez</h4>
+              <span>Family Traveler</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more cards here if needed -->
+      </div>
+
+      <!-- Navigation dots -->
+      <div class="testimonial-dots"></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- 
+
+<section class="testimonials" id="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">What Our Travelers Say</h2>
+            <p class="section-subtitle">Real experiences from our satisfied customers</p>
+        </div>
+
+        <div class="testimonials-slider-wrapper">
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Absolutely amazing experience! The team at Wanderlust Travel made our honeymoon in Bali unforgettable. Every detail was perfectly planned."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Sarah Johnson">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Newlywed Couple</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Professional service and excellent value for money. Our European tour was well-organized and we got to see everything we wanted. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Michael Chen">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Business Executive</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Family trip to Thailand was perfectly planned. The kids had a blast and we discovered amazing places we never would have found on our own."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Emily Rodriguez">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Family Traveler</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Family trip to Thailand was perfectly planned. The kids had a blast and we discovered amazing places we never would have found on our own."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Emily Rodriguez">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Family Traveler</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Family trip to Thailand was perfectly planned. The kids had a blast and we discovered amazing places we never would have found on our own."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Emily Rodriguez">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Family Traveler</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Family trip to Thailand was perfectly planned. The kids had a blast and we discovered amazing places we never would have found on our own."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Emily Rodriguez">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Family Traveler</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- (Add 2-3 more cards as needed) -->
+            </div>
+
+             <div class="testimonial-dots"></div>
+        </div>
+    </div>
+</section> -->
+
+
+
+
+
+
+
+
+    <section class="wedding-section">
+    <div class="content">
+      <h1>True happiness is found in the journeys we take, not just the destinations we reach.</h1>
+      <p>
+       "Life’s most beautiful journeys deserve the perfect beginning. With breathtaking settings and elegant spaces, we create unforgettable experiences to celebrate love, unity, and happiness on your special day. Let us help you craft moments that last a lifetime."</p>
+      <div class="magicalDiv">
+      <button class="enquire-btn">Get In Touch</button>
+      </div>
+    </div>
+    <div class="images">
+      <img src="./public/wedding.jpg" alt="Wedding Couple 1" />
+      <img src="./public/wedding2.jpg" alt="Wedding Couple 2" />
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Testimonials Section -->
+    <!-- <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Travelers Say</h2>
+                <p class="section-subtitle">Real experiences from our satisfied customers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Absolutely amazing experience! The team at Wanderlust Travel made our honeymoon in Bali unforgettable. Every detail was perfectly planned."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Sarah Johnson">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Newlywed Couple</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Professional service and excellent value for money. Our European tour was well-organized and we got to see everything we wanted. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Michael Chen">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Business Executive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Family trip to Thailand was perfectly planned. The kids had a blast and we discovered amazing places we never would have found on our own."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Emily Rodriguez">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Family Traveler</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <div class="contact-image">
+        <img src="https://images.pexels.com/photos/2958664/pexels-photo-2958664.jpeg" alt="Wedding" />
+      </div>
+      <div class="contact-form">
+       <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to plan your next adventure? Contact us today!</p>
+            </div>
+        <form id="contactForm" action="https://formsubmit.co/cyberlyadnan@gmail.com" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <!-- Optional hidden inputs -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="https://travellandingpage.pages.dev">
+
+                    </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="./about.html" class="footer-logo">
+                        <img src="./public/logo.webp" alt="Wanderlust Travel Logo" class="footer-logo-img">
+                    </a>
+                    <p>Your trusted partner for unforgettable travel experiences. We create memories that last a lifetime.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Flight Booking</a></li>
+                        <li><a href="#">Hotel Reservations</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                        <li><a href="#">Visa Assistance</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@wanderlusttravel.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Travel Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enquiry Modal -->
+    <div id="enquiryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Travel Enquiry</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="enquiryForm" action="https://formsubmit.co/cyberlyadnan@gmail.com" method="POST">
+                    <input type="hidden" id="packageName" name="package">
+                    <div class="form-group">
+                        <label for="enquiryName">Full Name *</label>
+                        <input type="text" id="enquiryName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="enquiryEmail">Email Address *</label>
+                        <input type="email" id="enquiryEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="enquiryPhone">Phone Number *</label>
+                        <input type="tel" id="enquiryPhone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="destination">Preferred Destination</label>
+                        <input type="text" id="destination" name="destination">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="travelDate">Travel Date</label>
+                            <input type="date" id="travelDate" name="travelDate">
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers</label>
+                            <select id="travelers" name="travelers">
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5+">5+ People</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="enquiryMessage">Special Requirements / Message</label>
+                        <textarea id="enquiryMessage" name="message" rows="4"></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" id="cancelEnquiry">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+                    </div>
+                     <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://travellandingpage.pages.dev">
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success-modal">
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Thank You!</h2>
+                <p>Your enquiry has been submitted successfully. Our travel experts will contact you within 24 hours.</p>
+                <button class="btn btn-primary" id="closeSuccess">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="scripts/main.js"></script>
+    <script src="scripts/modal.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/gallery.js"></script>
+    <script src="scripts/hero.js"></script>
+    <script src="scripts/testimonial.js"></script>
+</body>
+</html>
